@@ -1,0 +1,13 @@
+/* Cambiar color principal */
+.bg-primary {
+  background-color: #0066cc !important; /* Azul personalizado */
+}
+
+.btn-primary {
+  background-color: #0099ff;
+  border: none;
+}
+
+footer {
+  background: #111;
+}
